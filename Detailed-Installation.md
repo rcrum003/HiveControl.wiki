@@ -13,5 +13,9 @@ C. Reboot, when it asks.
 5. Then run:
 ``sudo bash ./install.sh``
 
-6. Wait a bunch of time while all the code is compiled/installed/downloaded. Depending on your processor and network connection this can be ~10m to 2 hrs.
+6. Wait a bunch of time while all the code is compiled/installed/downloaded. Depending on your processor and network connection this can be ~10m to 2 hrs. (Note, took 11 minutes with a RPI3 on a 30MB Internet connection)
+
+7. The script will ask you to set a password to access http://127.0.0.1/admin - type it twice.
+
+8.
 

@@ -12,3 +12,6 @@ C. Reboot, when it asks.
   ``curl https://raw.githubusercontent.com/rcrum003/HiveControl/master/install.sh -o install.sh``
 5. Then run:
 ``sudo bash ./install.sh``
+
+6. Wait a bunch of time while all the code is compiled/installed/downloaded. Depending on your processor and network connection this can be ~10m to 2 hrs.
+

@@ -8,5 +8,5 @@ B. Select "Finish"
 C. Reboot, when it asks.
 
 4. After reboot run:
-  curl https://raw.githubusercontent.com/rcrum003/HiveControl/master/install.sh -o install.sh
+  ``curl https://raw.githubusercontent.com/rcrum003/HiveControl/master/install.sh -o install.sh
     sudo bash ./install.sh

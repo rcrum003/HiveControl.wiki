@@ -3,8 +3,8 @@ This readme is useful if you are setting up the BeeCounter outside of the normal
 
 This only works with the Raspi-Cam. USB cameras are not supported (though easy for you to modify the code)
 
-First, ensure you have the latest code from our repository
-Run
+First, ensure you have the latest code from our repository Run
+
 	./home/HiveControl/upgrade.sh
 
 Then, once that installs, run

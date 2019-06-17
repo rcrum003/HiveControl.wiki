@@ -6,6 +6,8 @@ We can add support for other sensors, but you will have to send us a version you
 #### Temp/Humidity Sensor
 1. Temperhum USB sensors
 2. DHT22/DHT21
+3. BME680
+4. SHT31-D
 
 #### Weight Controller Boards with Load Cells
 1. Phidget1046 
@@ -25,7 +27,7 @@ We can add support for other sensors, but you will have to send us a version you
 
 ## In queue to support
 #### Weight
-Adam Equipment Scale
+
 
 #### Audio 
 
